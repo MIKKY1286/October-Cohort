@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* navbar */
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* border: 1px red solid; */
+    font-family: sans-serif;
+    padding: 10px 80px;
+    background-color: #f5f5ee;
+}
+
+.logo {
+    /* font-family: sans-serif; */
+    color: #0084ff;
+} 
+
+nav ul li {
+    list-style: none;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #000;
+
+}
+
+nav ul li a:hover {
+    color: white;
+    background-color: black;
+    animation: ease-in-out;
+    transition: 2s;
+}
+
+
+.buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.buttons button {
+    border: none;
+    background-color: black;
+    padding: 10px 30px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.buttons button a {
+    color: white;
+    text-decoration: none;
+}
+
+
+.buttons .login {
+    text-decoration: none;
+    color: blue;
+    background-color: green;
+    padding: 10px 25px;
+    border-radius: 15px;
+}
+
+.hambuger {
+    display: none;
+}
+
+@media(max-width: 1024px) {
+    .center {
+        display: none;
+    }
+
+    .buttons {
+        flex-direction: row-reverse;
+    }
+}
+
+@media(max-width: 458px) {
+    .hambuger {
+        display: block !;
+    }
+
+    .buttons {
+        display: none;
+    }
+}
+
+/* hero section */
+
+/* .hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 10px 80px;
+}
+
+.left-hero {
+    text-align: left;
+    border: 1px red solid;
+    width: 50%;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.left-hero h1 {
+    font-size: 73px;
+    font-family: cursive;
+}
+
+.left-hero p{
+    padding: 0px 120px 0px 0px;
+    font-family: sans-serif;
+}
+
+.right-hero {
+    width: 50%;
+}
+
+.right-hero img {
+    width: 100%;
+}
+
+
+@media(max-width: 465px) {
+    
+    .hero {
+        flex-direction: column;
+        align-items: left;
+        padding: 0px 60px 0px 0px;
+    }
+
+    .left-hero h1 {
+      font-size: 50px;
+    }
+
+    .left-hero {
+      text-align: left;
+      border: 1px red solid;
+      width: 50%;
+      padding-left: 10px;
+      padding-right: 30px;
+    }
+
+    .left-hero p{
+      padding: 0px 0px 0px 0px;
+      font-family: sans-serif;
+      font-size: 12px;
+    }
+} */
